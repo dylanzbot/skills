@@ -39,6 +39,7 @@ def run_node(module_name, function_name, args, env=None):
         ],
         capture_output=True,
         text=True,
+        encoding="utf-8",
         timeout=30,
         env=env,
     )
@@ -138,6 +139,7 @@ class ContractTests(unittest.TestCase):
                         cwd=temp_dir,
                         capture_output=True,
                         text=True,
+                        encoding="utf-8",
                         timeout=30,
                     )
                 self.assertNotEqual(completed.returncode, 0)
@@ -273,6 +275,7 @@ class ContractTests(unittest.TestCase):
                 [str(ROOT / "scripts" / "install.sh")],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -291,6 +294,7 @@ class ContractTests(unittest.TestCase):
                 [str(ROOT / "scripts" / "install.sh"), "--layout", "dsh-go"],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -309,6 +313,7 @@ class ContractTests(unittest.TestCase):
                 [str(ROOT / "scripts" / "install.sh"), "--layout", "dsh-go"],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -327,6 +332,7 @@ class ContractTests(unittest.TestCase):
                 [NODE, str(ROOT / "scripts" / "install.mjs"), "--layout", "dsh-go"],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -345,6 +351,7 @@ class ContractTests(unittest.TestCase):
                 [NODE, str(ROOT / "scripts" / "install.mjs"), "--layout", "dsh-go"],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -362,6 +369,7 @@ class ContractTests(unittest.TestCase):
                 [str(ROOT / "scripts" / "install.sh"), "--layout", "dsh-go"],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -384,6 +392,7 @@ class ContractTests(unittest.TestCase):
                 ],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
@@ -410,6 +419,7 @@ class ContractTests(unittest.TestCase):
                 ],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
                 timeout=30,
                 env=env,
             )
