@@ -22,6 +22,13 @@ LINK_PATTERN = re.compile(r"\]\(([^)]+)\)")
 BACKTICK_PATH_PATTERN = re.compile(r"`((?:scripts|references|assets)/[^`\s]+)`")
 
 
+def configure_stdio():
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(encoding="utf-8")
+
+
 def parse_frontmatter_block(text):
     try:
         result = yaml.safe_load(text)
@@ -75,6 +82,7 @@ def check_skill(skill_dir):
 
 
 def main():
+    configure_stdio()
     root = Path(__file__).resolve().parent.parent
     skills_dir = root / "skills"
     if not skills_dir.is_dir():

@@ -429,6 +429,20 @@ class ContractTests(unittest.TestCase):
             errors = validator.check_skill(skill)
             self.assertTrue(any("不是合法 YAML" in error for error in errors))
 
+    def test_validator_handles_non_utf8_console(self):
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "cp1252"
+        completed = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "validate_skills.py")],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            timeout=30,
+            env=env,
+        )
+        self.assertEqual(completed.returncode, 0, completed.stderr)
+        self.assertIn("校验通过", completed.stdout)
+
 
 def load_module_from_path(name, path):
     spec = importlib.util.spec_from_file_location(name, path)
