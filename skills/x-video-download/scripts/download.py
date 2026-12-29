@@ -371,6 +371,10 @@ def process(link, want, out, as_dir):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("links", nargs="*", help="一个或多个 X 视频链接")
     ap.add_argument("--text", help="从原文提取链接（字面文本，或 @文件路径）")
