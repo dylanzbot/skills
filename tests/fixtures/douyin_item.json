@@ -1,0 +1,16 @@
+{
+  "aweme_id": "1234567890123456789",
+  "desc": "demo",
+  "author": {
+    "nickname": "demo-author"
+  },
+  "video": {
+    "duration": 12000,
+    "play_addr": {
+      "uri": "demo-video-id",
+      "url_list": [
+        "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=demo-video-id"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Result": {
+    "Data": {
+      "PlayInfoList": [
+        {
+          "Definition": "720P",
+          "Size": 1000,
+          "Duration": 10,
+          "MainPlayUrl": "https://example.invalid/720.mp4",
+          "BackupPlayUrl": "https://example.invalid/720-backup.mp4"
+        },
+        {
+          "Definition": "1080P",
+          "Size": 2000,
+          "Duration": 10,
+          "MainPlayUrl": "https://example.invalid/1080.mp4",
+          "BackupPlayUrl": "https://example.invalid/1080-backup.mp4"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "data": {
+    "quality": 80,
+    "accept_quality": [32, 64, 80],
+    "durl": [
+      {
+        "url": "https://example.invalid/demo.mp4",
+        "size": 4096
+      }
+    ]
+  }
+}

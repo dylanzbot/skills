@@ -1,0 +1,10 @@
+{
+  "title": "demo",
+  "author": "demo-author",
+  "mid": "1234567890123",
+  "duration": 12,
+  "urls": {
+    "高清 720P": "https://video.weibocdn.com/demo-720.mp4",
+    "高清 1080P": "https://video.weibocdn.com/demo-1080.mp4"
+  }
+}
